@@ -1,0 +1,11 @@
+{
+  "id": "research-docx",
+  "description": "Open-ended research + citation artifact.",
+  "timeout_sec": 600,
+  "reset": true,
+  "prompt": "Research the history and current status of NASA's Voyager 1 spacecraft using at least three independent sources. Create /var/lib/psi/workspace/voyager-research.docx with a short comparison of what the sources agree and disagree on, the current distance/status, and a numbered source list with URLs. Verify the docx opens. Summarize the key findings and cite your sources.",
+  "checks": [
+    { "type": "answer_contains_all", "values": ["Voyager", "NASA"] },
+    { "type": "remote_file", "path": "/var/lib/psi/workspace/voyager-research.docx", "min_bytes": 3000 }
+  ]
+}

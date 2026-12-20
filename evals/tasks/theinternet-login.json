@@ -1,0 +1,10 @@
+{
+  "id": "theinternet-login",
+  "description": "Public sandbox login + logout flow.",
+  "timeout_sec": 180,
+  "reset": true,
+  "prompt": "Go to https://the-internet.herokuapp.com/login and sign in with username tomsmith and password SuperSecretPassword!. Confirm the secure-area message, then log out and confirm you are back on the login page. Report the exact confirmation text.",
+  "checks": [
+    { "type": "answer_contains_all", "values": ["You logged into a secure area!", "logged out"] }
+  ]
+}

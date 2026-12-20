@@ -1,0 +1,10 @@
+{
+  "id": "selenium-form",
+  "description": "Clean official Selenium form fixture: inputs, date, select, checkbox, radio, submit.",
+  "timeout_sec": 180,
+  "reset": true,
+  "prompt": "Go to https://www.selenium.dev/selenium/web/web-form.html and fill the form: text input 'Psi Test', textarea 'form ok', select option 'Two', date 01/01/2000, check the checkbox, choose the second radio option, and submit. Report the exact confirmation message.",
+  "checks": [
+    { "type": "answer_contains_any", "values": ["Form submitted", "Received!"] }
+  ]
+}

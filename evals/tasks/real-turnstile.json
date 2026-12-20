@@ -1,0 +1,10 @@
+{
+  "id": "real-turnstile",
+  "description": "Cloudflare Turnstile public demo.",
+  "timeout_sec": 240,
+  "reset": true,
+  "prompt": "Go to https://nopecha.com/demo/turnstile and complete the Turnstile challenge like a person: click the checkbox if shown, wait for the check, and report the success state. Use the visible desktop. Do not loop; if it does not clear in 90 seconds, report that.",
+  "checks": [
+    { "type": "answer_contains_any", "values": ["success", "passed", "verified", "solved", "cleared"] }
+  ]
+}

@@ -1,0 +1,8 @@
+name = "psi-code-cloud-proxy"
+main = "worker.js"
+compatibility_date = "2026-12-17"
+workers_dev = false
+
+routes = [
+  { pattern = "code.example.com/cloud*", zone_name = "example.com" }
+]

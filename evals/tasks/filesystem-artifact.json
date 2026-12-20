@@ -1,0 +1,11 @@
+{
+  "id": "filesystem-artifact",
+  "description": "Shell/artifact test: create and verify a file on the VM.",
+  "timeout_sec": 120,
+  "reset": true,
+  "prompt": "Create /var/lib/psi/workspace/eval-artifact.txt containing exactly three lines: Psi eval, filesystem ok, and today's date. Verify it exists and print its contents.",
+  "checks": [
+    { "type": "remote_file", "path": "/var/lib/psi/workspace/eval-artifact.txt", "min_bytes": 20 },
+    { "type": "answer_contains_all", "values": ["filesystem ok"] }
+  ]
+}

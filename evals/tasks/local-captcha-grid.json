@@ -1,0 +1,16 @@
+{
+  "id": "local-captcha-grid",
+  "description": "Local image-grid CAPTCHA.",
+  "timeout_sec": 180,
+  "reset": true,
+  "prompt": "Go to http://127.0.0.1:8099/captcha-grid.html and solve the grid challenge: click every tile that contains the letter A, then Verify. Report the exact result.",
+  "checks": [
+    {
+      "type": "answer_contains_all",
+      "values": [
+        "Verified"
+      ]
+    }
+  ],
+  "local": true
+}

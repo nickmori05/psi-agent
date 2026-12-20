@@ -1,0 +1,16 @@
+{
+  "id": "local-captcha-checkbox",
+  "description": "Local checkbox/Turnstile-style CAPTCHA.",
+  "timeout_sec": 180,
+  "reset": true,
+  "prompt": "Go to http://127.0.0.1:8099/captcha-checkbox.html and complete the security check by clicking the I am not a robot checkbox, then Verify. Report the exact result.",
+  "checks": [
+    {
+      "type": "answer_contains_all",
+      "values": [
+        "Verified"
+      ]
+    }
+  ],
+  "local": true
+}

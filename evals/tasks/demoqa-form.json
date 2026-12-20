@@ -1,0 +1,16 @@
+{
+  "id": "demoqa-form",
+  "description": "Messy public form: fields, dropdowns, date picker, submit modal.",
+  "timeout_sec": 360,
+  "reset": true,
+  "prompt": "Go to https://demoqa.com/automation-practice-form and fill out the form: first name Psi, last name Test, email psi.test@example.com, gender Male, mobile 5551234567, date of birth 01 Jan 2000, subject Maths, hobby Sports, address 123 Test Street, state NCR, city Delhi. Submit it and report the exact modal confirmation text.",
+  "checks": [
+    {
+      "type": "answer_contains_all",
+      "values": [
+        "Thanks for submitting the form"
+      ]
+    }
+  ],
+  "slow": true
+}

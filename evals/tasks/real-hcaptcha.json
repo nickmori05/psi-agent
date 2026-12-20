@@ -1,0 +1,10 @@
+{
+  "id": "real-hcaptcha",
+  "description": "Real hCaptcha public demo.",
+  "timeout_sec": 330,
+  "reset": true,
+  "prompt": "Go to https://accounts.hcaptcha.com/demo and complete the real hCaptcha like a person: click the checkbox, solve any image challenge (read the instruction, click matching tiles, verify), and confirm the success state. Use the visible desktop. You have at most 3 attempts / 120 seconds. Report the result.",
+  "checks": [
+    { "type": "answer_contains_any", "values": ["Verification Success", "verified", "success", "passed"] }
+  ]
+}

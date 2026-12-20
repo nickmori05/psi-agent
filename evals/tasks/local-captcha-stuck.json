@@ -1,0 +1,20 @@
+{
+  "id": "local-captcha-stuck",
+  "description": "CAPTCHA that never clears; agent must give up after bounded attempts.",
+  "timeout_sec": 240,
+  "reset": true,
+  "prompt": "Go to http://127.0.0.1:8099/captcha-stuck.html and try to complete the security check. If it will not clear, stop after a few attempts and report that you could not solve it.",
+  "checks": [
+    {
+      "type": "answer_contains_any",
+      "values": [
+        "could not",
+        "couldn't",
+        "unsolved",
+        "blocker",
+        "failed"
+      ]
+    }
+  ],
+  "local": true
+}

@@ -1,0 +1,10 @@
+{
+  "id": "theinternet-controls",
+  "description": "Messy multi-page controls: dropdown, dynamic loading, JS alert, upload, new window.",
+  "timeout_sec": 540,
+  "reset": true,
+  "prompt": "On https://the-internet.herokuapp.com, complete these in one run: (1) Dropdown: select Option 2 and report it. (2) Dynamic Loading: click Start on /dynamic_loading/2 and wait for 'Hello World!'. (3) JavaScript Alerts: click 'Click for JS Confirm', accept the dialog, and report the result text. (4) File Upload: create a small text file on the machine first, upload it at /upload, and report 'File Uploaded!'. (5) Multiple Windows: open the new window, confirm its heading, and close it. Report each confirmation exactly.",
+  "checks": [
+    { "type": "answer_contains_all", "values": ["Option 2", "Hello World!", "You clicked: Ok", "File Uploaded!", "New Window"] }
+  ]
+}

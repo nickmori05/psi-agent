@@ -1,0 +1,16 @@
+[Unit]
+Description=Psi agent server
+After=network.target psi-chrome.service
+Wants=psi-chrome.service
+
+[Service]
+User=psi
+Group=psi
+WorkingDirectory=/var/lib/psi/psi
+EnvironmentFile=/var/lib/psi/psi.env
+ExecStart=/var/lib/psi/psi/psi-server serve
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target

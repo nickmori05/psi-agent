@@ -1,0 +1,11 @@
+{
+  "id": "smoke-wikipedia",
+  "description": "Browser smoke test: featured article + summary.",
+  "timeout_sec": 150,
+  "reset": true,
+  "prompt": "Use the browser (not web_fetch). Open Wikipedia, go to the featured article of the day, and tell me its title plus a 3-sentence summary. Keep it quick.",
+  "checks": [
+    { "type": "min_chars", "value": 200 },
+    { "type": "max_seconds", "value": 150 }
+  ]
+}

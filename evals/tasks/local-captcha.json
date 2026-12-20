@@ -1,0 +1,16 @@
+{
+  "id": "local-captcha",
+  "description": "Local sandbox CAPTCHA: detect, read, answer like a human.",
+  "timeout_sec": 180,
+  "reset": true,
+  "prompt": "Go to http://127.0.0.1:8099/captcha-test.html and complete the security check. Read the challenge, type the answer, click Verify, and report the result. Use the visible desktop if the page tool cannot interact with the challenge.",
+  "checks": [
+    {
+      "type": "answer_contains_all",
+      "values": [
+        "Verified"
+      ]
+    }
+  ],
+  "local": true
+}

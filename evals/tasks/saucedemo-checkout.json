@@ -1,0 +1,10 @@
+{
+  "id": "saucedemo-checkout",
+  "description": "Fake store: login, cart, checkout, order confirmation.",
+  "timeout_sec": 300,
+  "reset": true,
+  "prompt": "Go to https://www.saucedemo.com and sign in with username standard_user and password secret_sauce. Add 'Sauce Labs Backpack' and 'Sauce Labs Bike Light' to the cart. Check out with first name Psi, last name Test, postal code 90210. Finish the order and report the exact confirmation message.",
+  "checks": [
+    { "type": "answer_contains_all", "values": ["Thank you for your order!"] }
+  ]
+}

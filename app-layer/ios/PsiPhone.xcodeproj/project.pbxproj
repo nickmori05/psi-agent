@@ -1,0 +1,381 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		10266FF00FCB56D65D54C5E3 /* PhoneStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE2F0F2EC054DB812B25D84A /* PhoneStore.swift */; };
+		1EECEC230EDE7122586BE5DF /* PhoneRootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E0243B56FA2903B996B5690D /* PhoneRootView.swift */; };
+		27155A252329E44902AC50B9 /* PsiCore in Frameworks */ = {isa = PBXBuildFile; productRef = C24ECADD69D9F529675809DF /* PsiCore */; };
+		2C00677317F1A007FA5F7A0D /* PsiPhoneApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 81309D7673B9B74A866654B2 /* PsiPhoneApp.swift */; };
+		84A9E0A3F9B1760F7D09AFBF /* pilot.json in Resources */ = {isa = PBXBuildFile; fileRef = 25A6053ACF72DB2CF75935C5 /* pilot.json */; };
+		B571FF0B8C418B49F541D109 /* PhoneSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C363699EBAF1417409FE55EC /* PhoneSettingsView.swift */; };
+		B89C63ED13445858A9D61683 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C28A6812C51FC3A5F3C669AB /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		25A6053ACF72DB2CF75935C5 /* pilot.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = pilot.json; sourceTree = "<group>"; };
+		81309D7673B9B74A866654B2 /* PsiPhoneApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PsiPhoneApp.swift; sourceTree = "<group>"; };
+		92D919E1FC2E4E15E573E8EC /* PsiPhone.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = PsiPhone.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C28A6812C51FC3A5F3C669AB /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		C363699EBAF1417409FE55EC /* PhoneSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhoneSettingsView.swift; sourceTree = "<group>"; };
+		CE2F0F2EC054DB812B25D84A /* PhoneStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhoneStore.swift; sourceTree = "<group>"; };
+		DB92E610D2A671DAC5D27121 /* psi-bot */ = {isa = PBXFileReference; lastKnownFileType = folder; name = "psi-bot"; path = "../macos/psi-bot"; sourceTree = SOURCE_ROOT; };
+		E0243B56FA2903B996B5690D /* PhoneRootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhoneRootView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		8641B800920A8B50404C477F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				27155A252329E44902AC50B9 /* PsiCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A438407B2DDA6C30D47AD859 /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				DB92E610D2A671DAC5D27121 /* psi-bot */,
+			);
+			name = Packages;
+			sourceTree = "<group>";
+		};
+		A4DA2323069144532122195E = {
+			isa = PBXGroup;
+			children = (
+				A438407B2DDA6C30D47AD859 /* Packages */,
+				E588429C17C5DFC8FEE5B37C /* Resources */,
+				D2625B87896C399975B6610A /* Sources */,
+				FE22EA4C3C83F494F040C323 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		D2625B87896C399975B6610A /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				C28A6812C51FC3A5F3C669AB /* Assets.xcassets */,
+				E0243B56FA2903B996B5690D /* PhoneRootView.swift */,
+				C363699EBAF1417409FE55EC /* PhoneSettingsView.swift */,
+				CE2F0F2EC054DB812B25D84A /* PhoneStore.swift */,
+				81309D7673B9B74A866654B2 /* PsiPhoneApp.swift */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		E588429C17C5DFC8FEE5B37C /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				25A6053ACF72DB2CF75935C5 /* pilot.json */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		FE22EA4C3C83F494F040C323 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				92D919E1FC2E4E15E573E8EC /* PsiPhone.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		B384E3906A95A15725BD0D2C /* PsiPhone */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E27E9EC8B4D33AA78E24B5A4 /* Build configuration list for PBXNativeTarget "PsiPhone" */;
+			buildPhases = (
+				DA4D7B29051C287794D1B94A /* Sources */,
+				51E231C4BF1DFD3B87A3CA4F /* Resources */,
+				8641B800920A8B50404C477F /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PsiPhone;
+			packageProductDependencies = (
+				C24ECADD69D9F529675809DF /* PsiCore */,
+			);
+			productName = PsiPhone;
+			productReference = 92D919E1FC2E4E15E573E8EC /* PsiPhone.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		EF411EDBA3AEF4850EB44A35 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					B384E3906A95A15725BD0D2C = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 40F820D514AD83DF4B55327E /* Build configuration list for PBXProject "PsiPhone" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = A4DA2323069144532122195E;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				3FD7F7ABBDBB3842D539399D /* XCLocalSwiftPackageReference "../macos/psi-bot" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = FE22EA4C3C83F494F040C323 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				B384E3906A95A15725BD0D2C /* PsiPhone */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		51E231C4BF1DFD3B87A3CA4F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B89C63ED13445858A9D61683 /* Assets.xcassets in Resources */,
+				84A9E0A3F9B1760F7D09AFBF /* pilot.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		DA4D7B29051C287794D1B94A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1EECEC230EDE7122586BE5DF /* PhoneRootView.swift in Sources */,
+				B571FF0B8C418B49F541D109 /* PhoneSettingsView.swift in Sources */,
+				10266FF00FCB56D65D54C5E3 /* PhoneStore.swift in Sources */,
+				2C00677317F1A007FA5F7A0D /* PsiPhoneApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		62128A59C86DB42A6D360006 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		A482698B68CCCF9889146741 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Psi;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.psi.phone;
+				PRODUCT_NAME = Psi;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		B4BA16AB492C38E3DF479CF3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Psi;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.psi.phone;
+				PRODUCT_NAME = Psi;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		C1B7F20F9E4CEF72A58E9866 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		40F820D514AD83DF4B55327E /* Build configuration list for PBXProject "PsiPhone" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				62128A59C86DB42A6D360006 /* Debug */,
+				C1B7F20F9E4CEF72A58E9866 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		E27E9EC8B4D33AA78E24B5A4 /* Build configuration list for PBXNativeTarget "PsiPhone" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A482698B68CCCF9889146741 /* Debug */,
+				B4BA16AB492C38E3DF479CF3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		3FD7F7ABBDBB3842D539399D /* XCLocalSwiftPackageReference "../macos/psi-bot" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = "../macos/psi-bot";
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		C24ECADD69D9F529675809DF /* PsiCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = PsiCore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = EF411EDBA3AEF4850EB44A35 /* Project object */;
+}

@@ -1,0 +1,8 @@
+[Unit]
+Description=Check Psi power policy every minute
+[Timer]
+OnBootSec=1min
+OnUnitActiveSec=15s
+AccuracySec=2s
+[Install]
+WantedBy=timers.target

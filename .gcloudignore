@@ -1,0 +1,11 @@
+.gcp/
+.cargo/
+.psi/
+.git/
+target/
+**/target/
+.env
+*.log
+docs/
+apps/
+web/

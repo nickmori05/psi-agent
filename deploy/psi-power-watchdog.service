@@ -1,0 +1,7 @@
+[Unit]
+Description=Psi power watchdog
+After=psi-server.service
+[Service]
+Type=oneshot
+Environment=PSI_IDLE_SUSPEND_SECS=300
+ExecStart=/usr/local/bin/psi-power-watchdog

@@ -1,0 +1,62 @@
+:root {
+  color-scheme: dark;
+  --bg: #0b0c0f;
+  --panel: #121419;
+  --panel-2: #171a20;
+  --border: #262a33;
+  --text: #e7e9ee;
+  --muted: #8d94a1;
+  --faint: #666d7a;
+  --accent: #5d9bff;
+  --user: #1e2b3f;
+  --assistant: #15181e;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; min-height: 100%; background: var(--bg); color: var(--text); }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  overscroll-behavior-y: none;
+}
+button, a { -webkit-tap-highlight-color: transparent; }
+.shell { max-width: 860px; margin: 0 auto; min-height: 100vh; padding: env(safe-area-inset-top) 16px calc(24px + env(safe-area-inset-bottom)); }
+.topbar { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 22px 4px 18px; }
+.brand { font-size: 18px; font-weight: 600; letter-spacing: -.03em; display: flex; align-items: center; gap: 8px; }
+.mark { color: var(--accent); font-size: 24px; line-height: 1; }
+.subtitle { color: var(--faint); font-size: 11px; margin-top: 3px; }
+.remote-link { color: var(--muted); font-size: 12px; text-decoration: none; border: 1px solid var(--border); padding: 7px 10px; border-radius: 8px; background: var(--panel); white-space: nowrap; }
+.remote-link:active { background: var(--panel-2); }
+h1 { font-size: 22px; letter-spacing: -.04em; margin: 0; font-weight: 600; }
+.list-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 10px; }
+.ghost, .back { border: 0; background: transparent; color: var(--muted); font-size: 12px; padding: 7px 2px; cursor: pointer; }
+.ghost:active, .back:active { color: var(--text); }
+.status { color: var(--faint); font-size: 12px; padding: 0 2px 12px; line-height: 1.5; }
+.session-list { display: flex; flex-direction: column; gap: 8px; }
+.session-card { display: block; width: 100%; text-align: left; border: 1px solid var(--border); background: var(--panel); color: inherit; border-radius: 12px; padding: 13px 14px; cursor: pointer; }
+.session-card:active { background: var(--panel-2); }
+.session-card.running { border-color: #2f5c45; }
+.running-label { color: #5fd48a; font-weight: 600; }
+.session-card-top { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+.session-title { font-size: 14px; font-weight: 500; line-height: 1.35; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+.session-repo { color: var(--accent); font-size: 11px; flex: 0 0 auto; }
+.session-meta { color: var(--faint); font-size: 11px; margin-top: 7px; display: flex; flex-wrap: wrap; gap: 4px 10px; }
+.empty { color: var(--faint); font-size: 13px; line-height: 1.6; padding: 28px 8px; text-align: center; }
+.thread-head { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; margin-bottom: 14px; }
+.thread-title-wrap { min-width: 0; }
+#thread-title { font-size: 18px; letter-spacing: -.025em; line-height: 1.3; }
+.thread-meta { color: var(--faint); font-size: 11px; margin-top: 3px; }
+.thread-messages { display: flex; flex-direction: column; gap: 16px; padding-bottom: 28px; }
+.message-row { display: flex; flex-direction: column; gap: 5px; }
+.message-row.user { align-items: flex-end; }
+.message-row.assistant { align-items: flex-start; }
+.message-label { color: var(--faint); font-size: 10px; letter-spacing: .04em; text-transform: uppercase; padding: 0 3px; }
+.bubble { max-width: 90%; border: 1px solid var(--border); border-radius: 14px; padding: 11px 13px; font-size: 14px; line-height: 1.55; white-space: pre-wrap; overflow-wrap: anywhere; }
+.message-row.user .bubble { background: var(--user); border-color: #2a3b52; border-bottom-right-radius: 4px; }
+.message-row.assistant .bubble { background: var(--assistant); border-bottom-left-radius: 4px; }
+.message-row.assistant .bubble.muted { color: var(--faint); }
+[hidden] { display: none !important; }
+@media (min-width: 700px) {
+  .shell { padding-left: 24px; padding-right: 24px; }
+  .topbar { padding-top: 28px; }
+  .bubble { max-width: 78%; }
+}

@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#111214">
+  <title>Psi Code Remote</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true"><span></span></span>
+      <div>
+        <div class="brand-name">Psi Code</div>
+        <div class="brand-sub">remote console</div>
+      </div>
+    </div>
+    <div class="top-actions">
+      <a class="link-button" href="https://psi.example.com" target="_blank" rel="noreferrer">Psi Console ↗</a>
+      <button id="new-chat" class="new-button" type="button">New chat</button>
+    </div>
+  </header>
+
+  <main class="shell">
+    <aside class="sessions" aria-label="Remote chats">
+      <div class="sessions-heading">
+        <span>Chats</span>
+        <span id="mode-label" class="mode-label">Ask</span>
+      </div>
+      <div id="session-list" class="session-list"></div>
+    </aside>
+
+    <section class="chat" aria-label="Chat">
+      <div class="chat-head">
+        <div class="chat-title-wrap">
+          <h1 id="chat-title">Remote chat</h1>
+          <div class="chat-meta"><span id="engine-state">Connecting</span><span class="dot-sep">·</span><span>Cloudflare Access protected</span></div>
+        </div>
+        <div id="chat-activity" class="chat-activity" aria-live="polite"></div>
+      </div>
+
+      <div id="messages" class="messages" role="log" aria-live="polite" aria-relevant="additions text">
+        <div class="empty-state">
+          <div class="empty-mark" aria-hidden="true"><span></span></div>
+          <h2>Take Psi Code with you</h2>
+          <p>Start a chat here and it runs on the real harness on your Mac, in the Psi repository. Tool approvals show up on this screen.</p>
+        </div>
+      </div>
+
+      <form id="composer" class="composer">
+        <textarea id="prompt" rows="1" placeholder="Ask Psi Code to build something…" aria-label="Message Psi Code"></textarea>
+        <button id="send" class="send-button" type="submit" aria-label="Send">
+          <svg class="send-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span class="stop-icon" aria-hidden="true"></span>
+        </button>
+      </form>
+      <div class="composer-hint">Enter sends · Shift+Enter for a new line</div>
+    </section>
+  </main>
+
+  <div id="permission-modal" class="modal" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="permission-title">
+      <div class="modal-kicker">Permission needed</div>
+      <h2 id="permission-title">Allow this tool?</h2>
+      <p id="permission-tool" class="permission-tool"></p>
+      <pre id="permission-detail" class="permission-detail"></pre>
+      <div class="modal-actions">
+        <button id="deny" class="ghost-button" type="button">Deny</button>
+        <button id="allow" class="primary-button" type="button">Allow once</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>

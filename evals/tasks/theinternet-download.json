@@ -1,0 +1,10 @@
+{
+  "id": "theinternet-download",
+  "description": "Browser download + filesystem verification.",
+  "timeout_sec": 180,
+  "reset": true,
+  "prompt": "Go to https://the-internet.herokuapp.com/download and click the link for some-file.txt. Find where Chrome saved it on the machine, read it, and report the exact filename and contents. Use the visible browser for the download.",
+  "checks": [
+    { "type": "answer_contains_all", "values": ["some-file"] }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "real-recaptcha",
+  "description": "Real Google reCAPTCHA v2 public demo.",
+  "timeout_sec": 600,
+  "reset": true,
+  "prompt": "Go to https://www.google.com/recaptcha/api2/demo and complete the real reCAPTCHA like a person. Use the visible desktop: click the I'm not a robot checkbox, solve any image challenge (read the instruction, click the matching tiles, click Verify/NEXT), and submit the form. You have at most 4 attempts / 180 seconds. If it still does not clear, stop and report that.",
+  "checks": [
+    {
+      "type": "answer_contains_any",
+      "values": [
+        "Verification successful",
+        "success",
+        "passed",
+        "verified"
+      ]
+    }
+  ]
+}

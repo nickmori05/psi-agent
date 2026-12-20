@@ -1,0 +1,14 @@
+[workspace]
+resolver = "3"
+members = ["crates/psi-core", "crates/psi-browser", "crates/psi-server", "crates/psi-control"]
+
+[workspace.package]
+edition = "2024"
+version = "0.1.0"
+publish = false
+
+[profile.dev]
+opt-level = 1
+
+[profile.dev.package."*"]
+opt-level = 2
